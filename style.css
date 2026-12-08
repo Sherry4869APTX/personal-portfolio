@@ -1,0 +1,662 @@
+/* =========================================
+   CUTE RETRO PORTFOLIO - STYLE.CSS
+   Colors: Light Pink, Mint, Lavender, Cream
+   Fonts: VT323 = Old Computer Font
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #FFF5F8;
+  background-image: radial-gradient(#FFD6E8 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+  font-family: 'Quicksand', sans-serif;
+  color: #4A2C3A;
+  padding: 20px;
+}
+
+/* ===== نافذة الحاسوب القديم ===== */
+.computer-window {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #FFFEF5;
+  border: 3px solid #4A2C3A;
+  border-radius: 18px;
+  box-shadow: 8px 8px 0 #FFB3C6, 8px 8px 0 3px #4A2C3A;
+  overflow: hidden;
+}
+
+/* ===== الشريط العلوي ===== */
+.top-bar {
+  background: #FFD6E8;
+  border-bottom: 3px solid #4A2C3A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+.dots { display: flex; gap: 7px; }
+.dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #4A2C3A; }
+.dot.red { background: #FF6B6B; }
+.dot.yellow { background: #FFD93D; }
+.dot.green { background: #B5EAD7; }
+.window-title { font-weight: 700; font-size: 13px; }
+.window-close { font-weight: 700; border: 2px solid #4A2C3A; padding: 2px 8px; background: white; border-radius: 6px; }
+
+/* ===== الغلاف مثل فيسبوك ===== */
+.cover-area {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background: #FFD6E8;
+  border-bottom: 3px solid #4A2C3A;
+}
+.cover-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== الصورة الشخصية ===== */
+.profile-wrapper {
+  position: absolute;
+  bottom: -65px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+.profile-photo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 4px solid #FF5D8F;
+  object-fit: cover;
+  background: white;
+  box-shadow: 0 0 0 5px white, 0 0 0 9px #FFB3C6, 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== الاسم الكامل ===== */
+.name-area {
+  padding: 80px 20px 10px 20px;
+  text-align: center;
+}
+.full-name {
+  font-family: 'Caveat', cursive;
+  font-size: 48px;
+  color: #FF5D8F;
+  line-height: 1;
+}
+.subtitle {
+  font-weight: 700;
+  font-size: 15px;
+  margin-top: 8px;
+}
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  background: #E6FFFA;
+  border: 1px solid #B5EAD7;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.online-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #2ECC71;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+/* ===== المعلومات الشخصية - تصميم مختلف ===== */
+/* تصميم شاشة حاسوب قديم إلكتروني */
+.info-box {
+  margin: 20px;
+  background: #1A1A2E;
+  border: 3px solid #4A2C3A;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 #CDB4DB;
+}
+.info-header {
+  background: #2A2A3A;
+  color: #B5EAD7;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 14px;
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #4A2C3A;
+}
+.info-content {
+  padding: 18px;
+}
+.retro-text {
+  font-family: 'VT323', monospace;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #7CFFB2;
+  text-shadow: 0 0 8px rgba(124,255,178,0.5);
+}
+.blink {
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* ===== أزرار الحسابات ===== */
+.social-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 5px 20px 20px 20px;
+}
+.btn {
+  width: 200px;
+  text-align: center;
+  background: white;
+  border: 2px solid #4A2C3A;
+  border-radius: 16px;
+  padding: 14px 10px;
+  text-decoration: none;
+  color: #4A2C3A;
+  box-shadow: 3px 3px 0 #FFB3C6;
+  transition: 0.2s;
+}
+.btn:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+.btn-icon { font-size: 28px; display: block; }
+.btn-text { font-weight: 700; font-size: 16px; display: block; margin-top: 4px; }
+.btn-sub { font-size: 12px; color: #9A8FBF; display: block; margin-top: 2px; word-break: break-all; }
+.btn.linkedin { background: #E6F0FF; }
+.btn.gmail { background: #FFE8E8; }
+.btn.instagram { background: #FFF0E6; }
+
+/* ===== المشاريع ===== */
+.projects-section {
+  padding: 20px;
+  border-top: 2px dashed #FF8FAB;
+  background: #FFF0F5;
+}
+.section-title {
+  font-family: 'Caveat', cursive;
+  font-size: 42px;
+  color: #FF5D8F;
+  text-align: center;
+}
+.section-subtitle {
+  text-align: center;
+  color: #9A8FBF;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* ثلاثة مربعات في كل سطر */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 700px) {
+  .projects-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 450px) {
+  .projects-grid { grid-template-columns: 1fr; }
+  .profile-photo { width: 130px; height: 130px; }
+  .full-name { font-size: 36px; }
+}
+
+.project-card {
+  background: white;
+  border: 2px solid #4A2C3A;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 4px 4px 0 #CDB4DB;
+  transition: 0.2s;
+}
+.project-card:hover {
+  transform: rotate(-1deg) translateY(-3px);
+  box-shadow: 6px 6px 0 #FF8FAB;
+}
+.project-image {
+  width: 100%;
+  height: 110px;
+  background: #FFF0F5;
+  border: 2px dashed #FFB3C6;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  color: #FF8FAB;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.project-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.project-card p {
+  font-size: 13px;
+  color: #7A6A7A;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.project-tags span {
+  display: inline-block;
+  font-size: 11px;
+  background: #E6E6FA;
+  padding: 3px 9px;
+  border-radius: 20px;
+  margin: 2px;
+}
+.project-link {
+  display: inline-block;
+  margin-top: 10px;
+  background: #4A2C3A;
+  color: white;
+  text-decoration: none;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.footer {
+  text-align: center;
+  padding: 16px;
+  background: #FFD6E8;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  border-top: 3px solid #4A2C3A;
+}
+
+/* ===== غرفة مع لوحة كبيرة ===== */
+.room-section { padding: 20px; background: #FFF0F5; border-top: 2px dashed #FF8FAB; text-align: center; }
+.wall-image-wrap {
+  position: relative;
+  width: 100%;
+  border: 3px solid #4A2C3A;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 5px 5px 0 #FFB3C6;
+}
+.wall-bg { width: 100%; display: block; }
+
+/* الأوراق المثبتة بدبابيس */
+.drag-paper {
+  position: absolute;
+  height: 60px;
+  width: 60px;
+  padding: 20px 10px 10px 10px;
+  border-radius: 3px;
+  box-shadow: 2px 3px 8px rgba(0,0,0,0.25);
+  cursor: grab;
+  user-select: none;
+  font-size: 12px;
+  line-height: 1.5;
+  z-index: 10;
+}
+.drag-paper h3 { font-size: 13px; text-align: center; margin-bottom: 4px; }
+.pink-paper { background: #FFD6E8; border: 1px solid #FFB3C6; }
+.yellow-paper { background: #FFF9C4; border: 1px solid #FFD93D; }
+.mint-paper { background: #D1F5E8; border: 1px solid #B5EAD7; }
+.photo-paper { background: white; border: 1px solid #E6E6E6; width: 60px; height: 60px; }
+.photo-paper img { width: 100%; height: 90px; object-fit: cover; }
+.photo-paper p { font-family: 'Caveat', cursive; font-size: 10px; text-align: center; }
+.quote { font-family: 'Caveat', cursive; font-size: 20px; line-height: 1.1; text-align: center; }
+
+/* الدبوس */
+.pin-dot {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  background: #FF5D8F;
+  border: 2px solid #4A2C3A;
+  border-radius: 50%;
+  box-shadow: 0 2px 3px rgba(0,0,0,0.3);
+}
+
+/* ===== المجلد الحقيقي المرسوم بالكود ===== */
+
+/* المجلدات الأربعة في نفس السطر */
+.folders-grid {
+  display: flex;              /* يجعلهم في سطر واحد */
+  flex-direction: row;        /* اتجاه أفقي */
+  justify-content: space-between;    /* توسيطهم في المنتصف */
+  align-items: flex-start;    /* محاذاة من الأعلى */
+  gap: 36px;                  /* مسافة بين المجلدات */
+  flex-wrap: nowrap;          /* منع النزول إلى سطر جديد */
+  width: 100%;
+  margin-top: 10px;
+}
+
+.folder {
+  flex: 1;                    /* كل مجلد يأخذ نفس العرض */
+  min-width: 0;               /* لكي لا يخرج عن السطر */
+  max-width: 240px;           /* أقصى عرض للمجلد */
+}
+
+.folder {
+  background: white;
+  border: 3px solid #4A2C3A;
+  border-radius: 14px;
+  padding: 24px 12px 18px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.folder:hover {
+  transform: rotate(-2deg) translateY(-4px);
+}
+.folder h3 { font-size: 16px; margin: 12px 0 4px 0; }
+.folder p { font-size: 12px; color: #9A8FBF; }
+.folder-tag {
+  display: inline-block;
+  margin-top: 10px;
+  background: #FFF0F5;
+  border: 1px solid #FFB3C6;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* إطار ملون لكل بطاقة */
+.folder-border-pink { border-color: #FF5D8F; box-shadow: 4px 4px 0 #FFB3C6; }
+.folder-border-pink:hover { box-shadow: 6px 6px 0 #FF5D8F; }
+.folder-border-yellow { border-color: #FFC93D; box-shadow: 4px 4px 0 #FFE08A; }
+.folder-border-yellow:hover { box-shadow: 6px 6px 0 #FFC93D; }
+.folder-border-mint { border-color: #2EC4A6; box-shadow: 4px 4px 0 #B5EAD7; }
+.folder-border-mint:hover { box-shadow: 6px 6px 0 #2EC4A6; }
+.folder-border-purple { border-color: #9A8FBF; box-shadow: 4px 4px 0 #CDB4DB; }
+.folder-border-purple:hover { box-shadow: 6px 6px 0 #9A8FBF; }
+
+/* شكل المجلد نفسه */
+.real-folder {
+  width: 130px;
+  height: 100px;
+  margin: 0 auto;
+  position: relative;
+}
+/* لسان المجلد في الأعلى */
+.folder-tab {
+  width: 62px;
+  height: 26px;
+  border-radius: 8px 8px 0 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 2px solid #4A2C3A;
+  border-bottom: none;
+}
+/* جسم المجلد */
+.folder-body {
+  width: 100%;
+  height: 82px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border: 2px solid #4A2C3A;
+  border-radius: 0 8px 8px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: inset 0 -8px 0 rgba(0,0,0,0.08);
+}
+.folder-label {
+  background: white;
+  border: 1.5px solid #4A2C3A;
+  border-radius: 20px;
+  padding: 2px 9px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.folder-sticker {
+  font-size: 26px;
+  line-height: 1;
+}
+
+/* ألوان المجلدات */
+.tab-pink, .body-pink { background: #FFD6E8; }
+.tab-yellow, .body-yellow { background: #FFF2A8; }
+.tab-mint, .body-mint { background: #C9F5E5; }
+.tab-purple, .body-purple { background: #E6E6FA; }
+
+/* عند تمرير الفأرة، يفتح المجلد قليلًا */
+.folder:hover .folder-body {
+  transform: translateY(-4px) rotate(-1deg);
+}
+.folder:hover .folder-tab {
+  transform: translateY(-2px);
+}
+
+/* ===== الخلفية المعتمة ===== */
+.popup-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(74, 44, 58, 0.55);
+  backdrop-filter: blur(2px);
+  z-index: 90;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s;
+}
+.popup-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== النافذة المنبثقة - صغيرة وطويلة - حاسوب قديم ===== */
+.popup-window {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  width: 380px;          /* صغيرة العرض */
+  max-width: 92vw;
+  height: 620px;         /* طويلة */
+  max-height: 88vh;
+  background: #FFFEF5;
+  border: 3px solid #4A2C3A;
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 #FF5D8F, 8px 8px 0 3px #4A2C3A;
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.popup-window.active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+.popup-topbar {
+  background: #FFD6E8;
+  border-bottom: 3px solid #4A2C3A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 12px;
+}
+.popup-dots { display: flex; gap: 6px; }
+.popup-title { font-weight: 700; font-size: 12px; }
+.popup-close {
+  background: white;
+  border: 2px solid #4A2C3A;
+  border-radius: 6px;
+  width: 26px; height: 26px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.popup-close:hover { background: #FF6B6B; color: white; }
+
+/* محتوى النافذة - قابل للتمرير لأنه طويل */
+.popup-content {
+  padding: 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+.popup-image {
+  width: 100%;
+  height: 150px;
+  background: #FFF0F5;
+  border: 2px dashed #FFB3C6;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  color: #FF8FAB;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+.popup-content h3 { font-size: 19px; margin-bottom: 4px; }
+.popup-date { font-size: 12px; color: #9A8FBF; margin-bottom: 10px; }
+.popup-desc { font-size: 13px; line-height: 1.7; color: #4A2C3A; }
+.popup-tags { margin: 12px 0; }
+.popup-tags span {
+  display: inline-block;
+  background: #E6E6FA;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin: 2px;
+}
+.popup-buttons { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.btn-popup {
+  background: #FF5D8F;
+  color: white;
+  text-decoration: none;
+  padding: 9px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.btn-popup.btn-white { background: white; color: #4A2C3A; border: 2px solid #4A2C3A; }
+.popup-note { margin-top: 14px; font-size: 11px; color: #9A8FBF; text-align: center; }
+/* جعل الشريط العلوي قابلاً للسحب */
+.popup-topbar {
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.popup-topbar:active {
+  cursor: grabbing;
+}
+/* عند التحريك، لا نريد أن يقفز التصميم */
+.popup-window.dragging {
+  transition: none;
+  box-shadow: 10px 12px 0 #FF5D8F, 10px 12px 0 3px #4A2C3A;
+}
+
+/* ===== قسم صور بولارويد ===== */
+.polaroid-section {
+  padding: 24px 14px 10px 14px;
+  background: #FFF0F5;
+  border-top: 2px dashed #FF8FAB;
+  text-align: center;
+}
+.polaroid-wall {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background: #FFFDF5;
+  border: 2px solid #4A2C3A;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #CDB4DB;
+  overflow: hidden;
+  margin-top: 10px;
+  /* خلفية على شكل فلين */
+  background-image: radial-gradient(#F5D6E8 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+/* الصورة نفسها */
+.polaroid {
+  position: absolute;
+  width: 210px;
+  background: white;
+  padding: 12px 12px 10px 12px;
+  border: 2px solid #4A2C3A;
+  border-radius: 4px;
+  box-shadow: 3px 4px 10px rgba(0,0,0,0.20);
+  cursor: grab;
+  user-select: none;
+  z-index: 10;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.06) !important;
+  box-shadow: 6px 8px 16px rgba(0,0,0,0.25);
+  z-index: 20;
+}
+.polaroid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid #E6E6E6;
+  display: block;
+}
+.polaroid-caption {
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  line-height: 1.1;
+  margin-top: 8px;
+  color: #4A2C3A;
+}
+.polaroid-date {
+  font-size: 11px;
+  color: #9A8FBF;
+  margin-top: 2px;
+}
+/* الدبوس في الأعلى */
+.polaroid-pin {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  background: #FF5D8F;
+  border: 2px solid #4A2C3A;
+  border-radius: 50%;
+  box-shadow: 0 2px 3px rgba(0,0,0,0.3);
+  z-index: 5;
+}
+
+/* على الهاتف: الصور فوق بعضها بشكل عمودي */
+@media (max-width: 700px) {
+  .polaroid-wall {
+    height: 1050px;
+  }
+  .polaroid {
+    width: 78%;
+    left: 11% !important;
+  }
+  .polaroid-1 { top: 15px !important; }
+  .polaroid-2 { top: 270px !important; }
+  .polaroid-3 { top: 525px !important; }
+  .polaroid-4 { top: 780px !important; }
+}
